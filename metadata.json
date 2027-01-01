@@ -1,0 +1,6 @@
+{
+  "name": "Zarin Gallery",
+  "description": "A luxury contemporary art gallery app in Lahore, Pakistan featuring curated artworks, exhibitions, Urdu/English RTL toggle, WhatsApp inquiries, and a Gemini-powered Art Advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
